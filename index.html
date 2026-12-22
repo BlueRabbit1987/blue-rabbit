@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#1b1b2f" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>파란토끼의 모험</title>
+    <script type="module" crossorigin src="./assets/index-r44.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DA9NVC9g.css">
+    <style id="joy-skin">
+      #dpad .base{background:url(./assets/ui_joy_base.png) center/100% 100% no-repeat !important;box-shadow:none !important;inset:0 !important}
+      #dpad .tick{opacity:0 !important}
+      #dpad .knob{background:url(./assets/ui_joy_knob.png) center/100% 100% no-repeat !important;box-shadow:none !important;border-radius:50%;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+      #dpad.held .knob{filter:drop-shadow(0 2px 3px rgba(0,0,0,.35)) brightness(1.08)}
+      #app.landscape #dpad{opacity:.8 !important}
+      .btn{background:url(./assets/ui_btn_a.png) center/100% 100% no-repeat !important;box-shadow:none !important;filter:drop-shadow(0 3px 3px rgba(0,0,0,.3))}
+      .btn[data-btn=b]{background-image:url(./assets/ui_btn_b.png) !important}
+      .btn span{color:transparent !important;position:relative}
+      .btn span:after{color:#fff;position:absolute;left:50%;transform:translateX(-50%);top:1.75em;white-space:nowrap;font-size:.7em;text-shadow:0 1px 2px #000,0 0 3px #000}
+      .btn.on{filter:brightness(1.12) drop-shadow(0 1px 2px rgba(0,0,0,.3)) !important}
+      #app.landscape .btn{opacity:.8 !important}
+    </style>
+    <style id="release">/* 배포용: 테스트 버튼·소리 상태 숨김. 다시 보이려면 이 줄을 지우면 됨 */#test-btn,#reset-btn,#audio-debug{display:none!important}</style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-area"><div id="game-frame"></div></div>
+
+      <!-- 가상 조작 버튼 (세로: 아래 패널 / 가로: 반투명 겹침) -->
+      <div id="pad">
+        <div id="dpad" aria-label="조이스틱">
+          <div class="base"><i class="tick up"></i><i class="tick down"></i><i class="tick left"></i><i class="tick right"></i></div>
+          <div class="knob"></div>
+        </div>
+        <div id="test-btn" aria-label="테스트: 성공으로 넘어가기">⏭ 성공</div>
+        <div id="reset-btn" aria-label="테스트: 진행 초기화">↺ 초기화</div>
+        <div id="audio-debug"></div>
+        <div id="sound-btn" aria-label="소리 켜기/끄기">🔊</div>
+        <div id="buttons">
+          <div class="btn" data-btn="b"><span>B</span></div>
+          <div class="btn" data-btn="a"><span>A</span></div>
+        </div>
+      </div>
+
+    </div>
+  </body>
+</html>
